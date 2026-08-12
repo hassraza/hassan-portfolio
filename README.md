@@ -49,7 +49,7 @@ A professional, modern portfolio website showcasing projects, skills, and experi
 
 ## 🎓 Education
 
-- **Bachelor's in Computer Science** | Bahria University | CGPA: 3.43/4.0
+- **Bachelor's in Computer Science** | Bahria University | CGPA: 3.49/4.0
 - **FSc Pre-Medical** | Linz College | 91% | Head Boy
 - **Matric Science** | Al Abbas School and College | 95% | 16th Position in Board
 
@@ -76,7 +76,7 @@ A professional, modern portfolio website showcasing projects, skills, and experi
 
 ## 🏆 Achievements
 
-- 🎓 CGPA 3.43 - Top-performing student
+- 🎓 CGPA 3.49 - Top-performing student
 - 🥇 IEEE Student Member - Bahria University
 - ❤️ Community Service - Ramzan Hadia Aftar Drive
 - 🤖 AI Development - Experience in AI-based applications
