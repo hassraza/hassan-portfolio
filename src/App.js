@@ -158,7 +158,7 @@ const App = () => {
     {
       degree: "Bachelor's in Computer Science",
       institution: "Bahria University",
-      score: "CGPA 3.43/4.0",
+      score: "CGPA 3.49/4.0",
       details: "Currently pursuing with strong academic performance in core CS subjects.",
       highlights: "Algorithms, OOP, DBMS, software engineering, parallel computing"
     },
@@ -192,9 +192,9 @@ const App = () => {
 
   // Achievements
   const achievements = [
-    { icon: "🎓", title: "CGPA 3.43", desc: "Top-performing student recognition" },
+    { icon: "🎓", title: "CGPA 3.49", desc: "Top-performing student recognition" },
     { icon: "🥇", title: "IEEE Member", desc: "IEEE Student Branch – Bahria University" },
-    { icon: "❤️", title: "Community Service", desc: "Participated in Ramzan Hadia Aftar Drive" },
+    { icon: "❤️", title: "Community Service", desc: "Member of Coverage team at CSP" },
     { icon: "🤖", title: "AI Development", desc: "Experience in AI-based application development" }
   ];
 
