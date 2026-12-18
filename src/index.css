@@ -1,47 +1,28 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+:root {
+  --ink: #0f172a;
+  --text: #475569;
+  --blue: #1d4ed8;
+  --line: #e2e8f0;
+  --soft: #f8fafc;
+  font: 100%/1.65 Inter, "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  scroll-padding-top: 76px;
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(to bottom, #0f172a, #1e293b);
-  color: #f1f5f9;
-}
-
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
-}
-
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 10px;
-}
-
-::-webkit-scrollbar-track {
-  background: #1f2937;
-}
-
-::-webkit-scrollbar-thumb {
-  background: linear-gradient(180deg, #3b82f6, #8b5cf6);
-  border-radius: 10px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(180deg, #2563eb, #7c3aed);
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, figure { margin: 0; }
+body { overflow-wrap: anywhere; }
+h1, h2, h3 { color: var(--ink); line-height: 1.17; letter-spacing: -.035em; }
+h1 { font-size: clamp(2.5rem, 5.25vw, 4.75rem); line-height: 1.04; letter-spacing: -.055em; max-width: 13ch; margin: 20px 0; }
+h2 { font-size: clamp(1.9rem, 3vw, 2.55rem); }
+h3 { font-size: 1.21rem; line-height: 1.35; }
+p + p, article p, strong + p { margin-top: .65rem; }
+strong { display: block; margin-top: 4px; font-weight: 600; color: var(--blue); }
+a { color: var(--blue); font-weight: 600; text-decoration: none; }
+button { font: inherit; color: inherit; background: white; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+a:hover { text-decoration: underline; text-underline-offset: 4px; }
+small, .earlier { font-size: .92rem; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  button, a, .project { transition: background .18s, color .18s, border-color .18s, box-shadow .18s; }
 }
